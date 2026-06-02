@@ -1,4 +1,4 @@
-export function layout(titulo, contenido) {
+export function layout(titulo, contenido, appName, appVersion) {
   return `
     <!DOCTYPE html>
     <html lang="es">
@@ -32,10 +32,18 @@ export function layout(titulo, contenido) {
         ${contenido}
       </main>
 
+      <footer>
+        <div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
+          <p>${appName}</p>
+          <p>${appVersion}</p>
+          <p>2026</p>
+        </div>
+      </footer>
+
       <script 
         src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
       </script>
     </body>
     </html>
   `;
-}
+}   

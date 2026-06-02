@@ -17,11 +17,11 @@ export function homePage(appName, appVersion) {
                 Versión: ${appVersion}
             </p>
 
-            <a href="/tareas" class="btn btn-primary">
+            <a href="/tareas" class="btn btn-primary"><i class="bi bi-eye-fill"></i>
                 Ver tareas
             </a>
 
-            <a href="/tareas/nueva" class="btn btn-outline-primary">
+            <a href="/tareas/nueva" class="btn btn-outline-primary"><i class="bi bi-file-plus-fill"></i>
                 Crear tarea
             </a>
         </div>

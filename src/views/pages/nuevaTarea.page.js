@@ -40,11 +40,11 @@ export function nuevaTareaPage() {
                         </select>
                     </div>
 
-                    <button type="submit" class="btn btn-primary">
+                    <button type="submit" class="btn btn-primary"><i class="bi bi-floppy-fill"></i>
                         Guardar
                     </button>
 
-                    <a href="/tareas" class="btn btn-secondary">
+                    <a href="/tareas" class="btn btn-secondary"><i class="bi bi-box-arrow-in-left"></i>
                         Cancelar
                     </a>
 

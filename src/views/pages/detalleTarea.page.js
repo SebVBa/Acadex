@@ -24,11 +24,11 @@ export function detalleTareaPage(tarea) {
                     <strong>Prioridad:</strong> ${tarea.prioridad}
                 </p>
 
-                <a href="/tareas" class="btn btn-secondary">
+                <a href="/tareas" class="btn btn-secondary"><i class="bi bi-box-arrow-in-left"></i>
                     Volver
                 </a>
 
-                <a href="/tareas/${tarea.id}/editar" class="btn btn-warning">
+                <a href="/tareas/${tarea.id}/editar" class="btn btn-warning"><i class="bi bi-pencil-square"></i>
                     Editar
                 </a>
             </div>

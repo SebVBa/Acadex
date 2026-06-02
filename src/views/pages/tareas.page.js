@@ -18,7 +18,7 @@ export function tareasPage(tareas) {
     let contenido = `
         <div class="d-flex justify-content-between align-items-center mb-4">
             <h1>Lista de tareas</h1>
-            <a href="/tareas/nueva" class="btn btn-primary">Nueva tarea</a>
+            <a href="/tareas/nueva" class="btn btn-primary"><i class="bi bi-file-plus-fill"></i> Nueva tarea</a>
         </div>
 
         <div class="card mb-4 shadow-sm">
@@ -35,7 +35,7 @@ export function tareasPage(tareas) {
                     </div>
 
                     <div class="col-md-4">
-                        <button type="submit" class="btn btn-outline-primary w-100">
+                        <button type="submit" class="btn btn-outline-primary w-100"><i class="bi bi-search"></i>
                             Filtrar
                         </button>
                     </div>
@@ -69,22 +69,48 @@ export function tareasPage(tareas) {
                     </span>
 
                     <div class="mt-3">
-                        <a href="/tareas/${tarea.id}" class="btn btn-sm btn-outline-primary">
+                        <a href="/tareas/${tarea.id}" class="btn btn-sm btn-outline-primary"><i class="bi bi-eye-fill"></i>
                             Ver detalle
                         </a>
 
-                        <a href="/tareas/${tarea.id}/editar" class="btn btn-sm btn-outline-warning">
+                        <a href="/tareas/${tarea.id}/editar" class="btn btn-sm btn-outline-warning"><i class="bi bi-pencil-square"></i>
                             Editar
                         </a>
 
                         <form action="/tareas/${tarea.id}/eliminar" method="POST" class="d-inline">
-                            <button type="submit" class="btn btn-sm btn-outline-danger">
+                            <button type="submit" class="btn btn-sm btn-outline-danger"><i class="bi bi-x-circle-fill"></i>
                                 Eliminar
                             </button>
                         </form>
                     </div>
                 </div>
             </div>
+            <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Nombre Tarea</th>
+      <th scope="col">Descripcion</th>
+      <th scope="col">Estado</th>
+      <th scope="col">Prioridad</th>
+      <th scope="col">Ver detalle</th>
+      <th scope="col">Editar</th>
+      <th scope="col">Eliminar</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>${tarea.titulo}</td>
+      <td>${tarea.descripcion}</td>
+      <td>${tarea.estado}</td>
+      <td>${tarea.prioridad}</td>
+      <td><button type="button" class="btn btn-primary"><i class="bi bi-eye-fill"></i> Ver detalle</button></td>
+      <td><button type="button" class="btn btn-warning"><i class="bi bi-pencil-square"></i> Editar</button></td>
+
+      <td><form action="/tareas/${tarea.id}/eliminar" method="POST" class="d-inline">
+                <button type="button" class="btn btn-danger"><i class="bi bi-x-circle-fill"></i> Eliminar</button></td>
+          </form>
+    </tr>
+</table>
         `;
     });
 

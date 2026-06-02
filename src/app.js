@@ -4,6 +4,7 @@ import tareasRoutes from "./routes/tareas.routes.js";
 import { loggerMiddleware } from "./middlewares/logger.middleware.js";
 import { homePage } from "./views/pages/home.page.js";
 import { error404Page } from "./views/pages/error404.page.js";
+import { layout } from "./views/layout.js";
 
 const app = express();
 const PORT = process.env.PORT || 4000;
@@ -15,6 +16,12 @@ app.use(loggerMiddleware);
 app.get("/", (req, res) => {
     res.send(
         homePage(
+            process.env.APP_NAME,
+            process.env.APP_VERSION
+        )
+    );
+    res.send(
+        layout(
             process.env.APP_NAME,
             process.env.APP_VERSION
         )

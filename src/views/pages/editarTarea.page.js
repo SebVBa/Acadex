@@ -83,11 +83,11 @@ export function editarTareaPage(tarea) {
                         </select>
                     </div>
 
-                    <button type="submit" class="btn btnwarning">
+                    <button type="submit" class="btn btnwarning"><i class="bi bi-arrow-clockwise"></i>
                         Actualizar
                     </button>
 
-                    <a href="/tareas" class="btn btnsecondary">
+                    <a href="/tareas" class="btn btnsecondary"><i class="bi bi-box-arrow-in-left"></i>
                         Cancelar
                     </a>
 
