@@ -1,8 +1,7 @@
 import { layout } from "../layout.js";
 
 export function homePage(appName, appVersion) {
-    return
-    layout(
+    return layout(
         "Inicio",
         `
         <div class="p-5 mb-4 bg-white rounded-3 shadow-sm">
